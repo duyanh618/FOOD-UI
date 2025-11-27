@@ -1,0 +1,103 @@
+.order-success-page {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.success-container {
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.success-icon {
+  font-size: 4rem;
+  margin-bottom: 20px;
+}
+
+.success-container h1 {
+  color: #27ae60;
+  margin-bottom: 30px;
+}
+
+.order-details {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.detail-row:last-child {
+  border-bottom: none;
+}
+
+.status.pending {
+  color: #f39c12;
+  font-weight: bold;
+}
+
+.success-actions {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.view-orders-btn,
+.continue-shopping-btn {
+  padding: 12px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+.view-orders-btn {
+  background: #e17055;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.view-orders-btn:hover {
+  background: #d63031;
+}
+
+.continue-shopping-btn {
+  background: #3498db;
+  color: white;
+}
+
+.continue-shopping-btn:hover {
+  background: #2980b9;
+}
+
+.support-info {
+  border-top: 2px solid #e9ecef;
+  padding-top: 20px;
+}
+
+.support-info p {
+  margin: 5px 0;
+  color: #636e72;
+}
+
+@media (max-width: 768px) {
+  .success-actions {
+    flex-direction: column;
+  }
+  
+  .success-container {
+    padding: 20px;
+  }
+}
